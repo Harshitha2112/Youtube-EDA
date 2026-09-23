@@ -4,9 +4,9 @@ This project performs Exploratory Data Analysis (EDA) on YouTube dataset data us
 The notebook analyzes views, likes, comments, categories, and engagement metrics to discover useful insights and trends from YouTube content data.
 
 ## 📌 Project Objectives
-- Clean and preprocess YouTube dataset
-- Analyze video performance metrics
-- Discover trends in views, likes, and comments
+- Clean and preprocess YouTube dataset.
+- Analyze video performance metrics.
+- Discover trends in views, likes, and comments.
 Identify:
 - Most viewed videos
 - Most liked categories
